@@ -51,6 +51,7 @@ array<string> LangTable =
 {
 	"en-US",
     "en-GB",
+    "en-RU",
     "zh"
 };
 
